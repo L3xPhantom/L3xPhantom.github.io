@@ -534,6 +534,24 @@
       font-size: 13.5px;
       color: var(--fg-muted);
     }
+    .mod-picture {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #05070c;
+      margin-bottom: 6px;
+    }
+    .mod-picture.is-empty {
+      display: grid;
+      place-items: center;
+      padding: 12px;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--fg-muted);
+      background: linear-gradient(135deg, rgba(34, 184, 255, 0.16), rgba(149, 107, 255, 0.2));
+    }
     .mod-card h3 { font-size: 16px; color: var(--fg); overflow-wrap: anywhere; }
     .mod-card .mod-by { font-size: 12px; }
     .mod-card .mod-needs strong { color: var(--fg); }
@@ -810,6 +828,7 @@
       <div class="mod-grid">
         <!-- mods:start (written by scripts/update-mods.mjs) -->
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/letilav0/VISE/add83ec4e47a6b3587b64420a4822de003b539fc/docs/assets/banner.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Loaders</span>
           <h3>VISE</h3>
           <p class="mod-by">by letilav0 · MIT</p>
@@ -817,6 +836,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/letilav0/VISE" target="_blank" rel="noopener noreferrer" aria-label="VISE on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/0x000NULL/vicehook/c975e42767b852e2459774e117ab2423672fc8ab/assets/social-preview.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Loaders</span>
           <h3>ViceHook</h3>
           <p class="mod-by">by 0x000NULL · MIT</p>
@@ -824,6 +844,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/0x000NULL/vicehook" target="_blank" rel="noopener noreferrer" aria-label="ViceHook on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/Alexr03/x3GPS/f45f4425a191f496b93df45519e0fe1280a1c140/docs/x3gps-title.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Fixes</span>
           <h3>x3GPS</h3>
           <p class="mod-by">by Alexr03 · v0.4.0 · 164 KB · MIT</p>
@@ -831,6 +852,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/Alexr03/x3GPS/releases/download/v0.4.0/x3GPS-v0.4.0.zip" rel="noopener noreferrer" aria-label="Download x3GPS">Download</a><a class="btn" href="https://github.com/Alexr03/x3GPS" target="_blank" rel="noopener noreferrer" aria-label="x3GPS on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/kAly-59/armor-over-jacket/81740875db9626928055a2c501a2969660beb2ef/media/aoj-banner.webp" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Fixes</span>
           <h3>Jacket Over Armor</h3>
           <p class="mod-by">by kAly-59 · v1.1.1 · 30 KB · MIT</p>
@@ -838,6 +860,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/kAly-59/armor-over-jacket/releases/download/v1.1.1/ArmorOverJacket.dll" rel="noopener noreferrer" aria-label="Download Jacket Over Armor">Download</a><a class="btn" href="https://github.com/kAly-59/armor-over-jacket" target="_blank" rel="noopener noreferrer" aria-label="Jacket Over Armor on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/bwcon/vice-city-3d/ae3dbdaf3e2fa649aafd346c20f9f58ac6e0c8e8/docs/banner.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Graphics</span>
           <h3>Vice City 3D</h3>
           <p class="mod-by">by bwcon · v1.0.1 · 1.0 MB · GPL-3.0</p>
@@ -845,6 +868,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/bwcon/vice-city-3d/releases/download/v1.0.1/ViceCity3D-1.0.1.zip" rel="noopener noreferrer" aria-label="Download Vice City 3D">Download</a><a class="btn" href="https://github.com/bwcon/vice-city-3d" target="_blank" rel="noopener noreferrer" aria-label="Vice City 3D on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/Victorcin/NoMansSea/953aa87396cfa17c9cc1b4e61996e5734b4818dc/arte/cartel.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Gameplay</span>
           <h3>No Man's Sea</h3>
           <p class="mod-by">by Victorcin · v1.1.0 · 84 KB · MIT</p>
@@ -853,6 +877,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/Victorcin/NoMansSea/releases/download/v1.1.0/NoMansSea-1.1.0.zip" rel="noopener noreferrer" aria-label="Download No Man's Sea">Download</a><a class="btn" href="https://github.com/Victorcin/NoMansSea" target="_blank" rel="noopener noreferrer" aria-label="No Man's Sea on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/bwcon/vice-hud-meters/4928d0c974e50dbad6493b4465dd233eab865a5b/docs/media/banner.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Menus and HUD</span>
           <h3>HUD Meters</h3>
           <p class="mod-by">by bwcon · v1.3.0 · 3.7 MB · GPL-3.0</p>
@@ -861,6 +886,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/bwcon/vice-hud-meters/releases/download/v1.3.0/HudMeters-1.3.0.zip" rel="noopener noreferrer" aria-label="Download HUD Meters">Download</a><a class="btn" href="https://github.com/bwcon/vice-hud-meters" target="_blank" rel="noopener noreferrer" aria-label="HUD Meters on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/bwcon/vice-mission-replay/8843774f5bd0cb5e0bf1616076a033ef9cf68170/docs/media/banner.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Gameplay</span>
           <h3>Mission &amp; Moments Replay</h3>
           <p class="mod-by">by bwcon · v1.8.1 · 682 KB · GPL-3.0</p>
@@ -869,6 +895,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/bwcon/vice-mission-replay/releases/download/v1.8.1/MissionReplay-1.8.1.zip" rel="noopener noreferrer" aria-label="Download Mission &amp; Moments Replay">Download</a><a class="btn" href="https://github.com/bwcon/vice-mission-replay" target="_blank" rel="noopener noreferrer" aria-label="Mission &amp; Moments Replay on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/Suat-Gta/wled-lights/6905f08effa1486af09f09d84caf74aec80d7108/media/banner.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Extras</span>
           <h3>WLED Lights</h3>
           <p class="mod-by">by Suat-Gta · v1.4 · 391 KB · MIT</p>
@@ -877,6 +904,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/Suat-Gta/wled-lights/releases/download/v1.4/WledLights.asi" rel="noopener noreferrer" aria-label="Download WLED Lights">Download</a><a class="btn" href="https://github.com/Suat-Gta/wled-lights" target="_blank" rel="noopener noreferrer" aria-label="WLED Lights on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/nemojinn/subtitles-plus/ae3f161e51cdfb0813d48230fb97ad0169365fca/images/cover.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Menus and HUD</span>
           <h3>Subtitles Plus</h3>
           <p class="mod-by">by nemojinn · v1.1.0 · 68.5 MB · GPL-3.0</p>
@@ -885,6 +913,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/nemojinn/subtitles-plus/releases/download/v1.1.0/SubtitlesPlus-1.1.0.zip" rel="noopener noreferrer" aria-label="Download Subtitles Plus">Download</a><a class="btn" href="https://github.com/nemojinn/subtitles-plus" target="_blank" rel="noopener noreferrer" aria-label="Subtitles Plus on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/ttolerantss/ScooterFam/210f939248b2c1f7ab6a50b6b0f21d9fbf4d9038/assets/hero.webp" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Gameplay</span>
           <h3>ScooterFam</h3>
           <p class="mod-by">by ttolerantss · v0.1.0 · 154 KB · MIT</p>
@@ -893,6 +922,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/ttolerantss/ScooterFam/releases/download/v0.1.0/ScooterFam-0.1.0.zip" rel="noopener noreferrer" aria-label="Download ScooterFam">Download</a><a class="btn" href="https://github.com/ttolerantss/ScooterFam" target="_blank" rel="noopener noreferrer" aria-label="ScooterFam on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/andizla/true-hulls/7a879f8fbd1b08bc812572c6e97c101afd4b55dc/images/cover.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Gameplay</span>
           <h3>True Hulls</h3>
           <p class="mod-by">by andizla · v1.0.0 · 168 KB · AGPL-3.0</p>
@@ -901,6 +931,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/andizla/true-hulls/releases/download/v1.0.0/True-Hulls-1.0.0.zip" rel="noopener noreferrer" aria-label="Download True Hulls">Download</a><a class="btn" href="https://github.com/andizla/true-hulls" target="_blank" rel="noopener noreferrer" aria-label="True Hulls on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <div class="mod-picture is-empty" aria-hidden="true">Unrestricted Camera</div>
           <span class="section-eyebrow">Gameplay</span>
           <h3>Unrestricted Camera</h3>
           <p class="mod-by">by f0rreta · v1.0.0 · 97 KB · MIT</p>
@@ -909,6 +940,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/f0rreta/UnrestrictedCamera/releases/download/release/UnrestrictedCamera_1.0.0.zip" rel="noopener noreferrer" aria-label="Download Unrestricted Camera">Download</a><a class="btn" href="https://github.com/f0rreta/UnrestrictedCamera" target="_blank" rel="noopener noreferrer" aria-label="Unrestricted Camera on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <div class="mod-picture is-empty" aria-hidden="true">BodySurgery</div>
           <span class="section-eyebrow">Menus and HUD</span>
           <h3>BodySurgery</h3>
           <p class="mod-by">by f0rreta · v2.0.0 · 43 KB · GPL-3.0</p>
@@ -917,6 +949,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/f0rreta/BodySurgery/releases/download/v2.0.0/BodySurgery.2.0.0.zip" rel="noopener noreferrer" aria-label="Download BodySurgery">Download</a><a class="btn" href="https://github.com/f0rreta/BodySurgery" target="_blank" rel="noopener noreferrer" aria-label="BodySurgery on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://github.com/user-attachments/assets/6ecfac46-efd4-4eac-bdc3-2ff6eb7f92a0" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Menus and HUD</span>
           <h3>Calories Editor</h3>
           <p class="mod-by">by f0rreta · 2026-12-27 · 100 KB · MIT</p>
@@ -925,6 +958,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/f0rreta/CaloriesEditor/releases/download/release/CaloriesEditor.zip" rel="noopener noreferrer" aria-label="Download Calories Editor">Download</a><a class="btn" href="https://github.com/f0rreta/CaloriesEditor" target="_blank" rel="noopener noreferrer" aria-label="Calories Editor on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/BlackPaw21/Flamingo/9e2a3cfc5c91ec0b7712b59046635fbc26939779/docs/banner.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Menus and HUD</span>
           <h3>Flamingo</h3>
           <p class="mod-by">by BlackPaw21 · v1.3.0 · 52 KB · MIT</p>
@@ -933,6 +967,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/BlackPaw21/Flamingo/releases/download/v1.3.0/flamingo.luau" rel="noopener noreferrer" aria-label="Download Flamingo">Download</a><a class="btn" href="https://github.com/BlackPaw21/Flamingo" target="_blank" rel="noopener noreferrer" aria-label="Flamingo on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/grosskeks/Snake/507b8d3b469f6fbcd9e337090e18177e4bd2cecf/banner.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Extras</span>
           <h3>Serpent</h3>
           <p class="mod-by">by grosskeks · v1.0.1 · 774 KB · MIT</p>
@@ -941,6 +976,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/grosskeks/Snake/releases/download/1.0.1/snake.zip" rel="noopener noreferrer" aria-label="Download Serpent">Download</a><a class="btn" href="https://github.com/grosskeks/Snake" target="_blank" rel="noopener noreferrer" aria-label="Serpent on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/dumpsabfuck/gta6-lastfm/2e6b58015bdeca08c623594612cd9ae0301c6775/images/icon.png" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Extras</span>
           <h3>Last.fm Scrobbler</h3>
           <p class="mod-by">by dumpsabfuck · v1.4.0 · 954 KB · MIT</p>
@@ -949,6 +985,7 @@
           <div class="btn-group"><a class="btn" href="https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.4.0/gta6-lastfm.zip" rel="noopener noreferrer" aria-label="Download Last.fm Scrobbler">Download</a><a class="btn" href="https://github.com/dumpsabfuck/gta6-lastfm" target="_blank" rel="noopener noreferrer" aria-label="Last.fm Scrobbler on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
+          <img class="mod-picture" src="https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-adaptive-fps-guardian/f618be38971701215441ef8a8d7ac117925ba687/assets/gallery/01_stutter_vs_smooth.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" />
           <span class="section-eyebrow">Fixes</span>
           <h3>Adaptive FPS Guardian</h3>
           <p class="mod-by">by nocturnalworship5-glitch · v1.0.1 · 46 KB · MIT</p>
