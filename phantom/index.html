@@ -517,6 +517,20 @@
       gap: 6px;
     }
     .info-card .btn { margin-top: 14px; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .shots img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    .shots figcaption { margin-top: 8px; font-size: 13px; color: var(--fg-muted); }
     .mod-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
@@ -818,6 +832,30 @@
           Expected native FPS: <strong>45–62 FPS</strong> at 1440p (Series X / PS5 Pro preset, Ray Reconstruction enabled).
         </div>
       </article>
+    </section>
+
+    <section id="launcher" style="margin-top: 46px">
+      <span class="section-eyebrow">Launcher</span>
+      <h2 class="section-title">The Phantom Launcher</h2>
+      <p class="section-desc">Pictures of the running v1.0.1 launcher. The pictures of the mods belong to their authors.</p>
+      <div class="shots">
+        <figure>
+          <a href="assets/launcher/play.webp" aria-label="Open the picture: Play: two steps on the first start"><img src="assets/launcher/play.webp" width="1920" height="1200" alt="The Play page on the first start, with its two setup steps" loading="lazy" /></a>
+          <figcaption>Play: two steps on the first start</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/launcher/marketplace.webp" aria-label="Open the picture: Marketplace: find and install mods"><img src="assets/launcher/marketplace.webp" width="1920" height="1200" alt="The Marketplace with cards of mods and their Install buttons" loading="lazy" /></a>
+          <figcaption>Marketplace: find and install mods</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/launcher/mod-details.webp" aria-label="Open the picture: Each mod can be switched on or off"><img src="assets/launcher/mod-details.webp" width="1920" height="1200" alt="The details of an installed mod with its on/off switch" loading="lazy" /></a>
+          <figcaption>Each mod can be switched on or off</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/launcher/settings.webp" aria-label="Open the picture: Settings: graphics, sound, keys and paths"><img src="assets/launcher/settings.webp" width="1920" height="1200" alt="The Settings page with the graphics options" loading="lazy" /></a>
+          <figcaption>Settings: graphics, sound, keys and paths</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section id="mods" style="margin-top: 46px">
