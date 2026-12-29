@@ -5,7 +5,7 @@
       "id": "vise",
       "title": "VISE",
       "author": "letilav0",
-      "summary": "VI Script Extender: runs .asi plugins and Luau scripts. It comes with its own installer: download the Runner Bundle from its page, extract it and run Install-VISE.cmd.",
+      "summary": "VI Script Extender: runs .asi plugins and Luau scripts. In Phantom v1.0.2 or later, switch it on under Mods > Installed: the launcher downloads and installs it. In older versions, use the Runner Bundle from its page and run Install-VISE.cmd.",
       "categories": [
         "Loaders"
       ],

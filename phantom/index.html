@@ -678,7 +678,7 @@
         </div>
         <div class="score-box">
           <div class="score-num">97.4<span>%</span></div>
-          <div class="score-sub">Playable · v1.0.1 Phantom</div>
+          <div class="score-sub">Playable · v1.0.2 Phantom</div>
         </div>
       </div>
 
@@ -734,7 +734,7 @@
               <img src="assets/phantom-avatar.png" alt="" />
               <div>
                 <div class="repo-name">phantom <span style="font-size:12px;color:var(--pink);font-weight:700;">PRIVATE</span></div>
-                <div class="repo-slug">L3xPhantom/phantom · v1.0.1</div>
+                <div class="repo-slug">L3xPhantom/phantom · v1.0.2</div>
               </div>
             </div>
             <div class="score-box">
@@ -754,7 +754,7 @@
             </div>
           </div>
 
-          <div class="progress-shell" style="height:18px;" role="progressbar" aria-label="Phantom v1.0.1 build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="97.4" aria-valuetext="97.4%">
+          <div class="progress-shell" style="height:18px;" role="progressbar" aria-label="Phantom v1.0.2 build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="97.4" aria-valuetext="97.4%">
             <div class="progress-fill"></div>
             <div class="progress-ticks" aria-hidden="true">
               <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -791,9 +791,9 @@
               <a class="btn" href="#fluxer">Fluxer Tester Channel</a>
               <a class="btn" href="https://buymeacoffee.com/lexiphantom67" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☕</span> Support Lexer</a>
             </div>
-            <a class="btn gh" href="https://github.com/L3xPhantom/phantom" target="_blank" rel="noopener noreferrer">GitHub (Private)</a>
+            <a class="btn gh" href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">Source code (GitHub)</a>
           </div>
-          <p class="access-note">The GitHub repository is private: its links, including “Report a test”, open only for approved testers who are signed in.</p>
+          <p class="access-note">The source code is public. Test builds and “Report a test” are in a private repository, open only for approved testers who are signed in.</p>
         </div>
       </div>
     </section>
@@ -801,7 +801,7 @@
     <section class="two-col" id="testers">
       <article class="info-card">
         <h2>Private Tester Access (Invite-Only)</h2>
-        <p>Phantom is currently private and available only to Lexer and manually approved testers.</p>
+        <p>Test builds of Phantom are available only to Lexer and manually approved testers. The source code is <a href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">public</a> under GPL-3.0-or-later.</p>
         <ul>
           <li><strong>Step 1:</strong> Get an invite to the private Phantom Fluxer channel, then send your GitHub username there.</li>
           <li><strong>Step 2:</strong> Once Lexer approves your GitHub handle (<code>@username</code>), you gain access to the private <code>L3xPhantom/phantom</code> repository and release ZIPs.</li>
@@ -837,7 +837,7 @@
     <section id="launcher" style="margin-top: 46px">
       <span class="section-eyebrow">Launcher</span>
       <h2 class="section-title">The Phantom Launcher</h2>
-      <p class="section-desc">Pictures of the running v1.0.1 launcher. The pictures of the mods belong to their authors.</p>
+      <p class="section-desc">Pictures of the running v1.0.2 launcher. The pictures of the mods belong to their authors.</p>
       <div class="shots">
         <figure>
           <a href="assets/launcher/play.webp" aria-label="Open the picture: Play: two steps on the first start"><img src="assets/launcher/play.webp" width="1920" height="1200" alt="The Play page on the first start, with its two setup steps" loading="lazy" /></a>
@@ -852,6 +852,10 @@
           <figcaption>Each mod can be switched on or off</figcaption>
         </figure>
         <figure>
+          <a href="assets/launcher/mods.webp" aria-label="Open the picture: Mod Manager: your mods and what they still need"><img src="assets/launcher/mods.webp" width="1920" height="1200" alt="The Mod Manager with an installed mod, its switch and the files it still needs" loading="lazy" /></a>
+          <figcaption>Mod Manager: your mods and what they still need</figcaption>
+        </figure>
+        <figure>
           <a href="assets/launcher/settings.webp" aria-label="Open the picture: Settings: graphics, sound, keys and paths"><img src="assets/launcher/settings.webp" width="1920" height="1200" alt="The Settings page with the graphics options" loading="lazy" /></a>
           <figcaption>Settings: graphics, sound, keys and paths</figcaption>
         </figure>
@@ -861,7 +865,7 @@
     <section id="mods" style="margin-top: 46px">
       <span class="section-eyebrow">Mods</span>
       <h2 class="section-title">Mods for Phantom</h2>
-      <p class="section-desc">Install them from the launcher: open <strong>Marketplace</strong>, press <strong>Install</strong>, then switch each mod on or off. Every download comes from its author's own GitHub release.</p>
+      <p class="section-desc">Install them from the launcher: open <strong>Marketplace</strong>, press <strong>Install</strong>, then switch each mod on or off there or under <strong>Mods</strong>. Phantom v1.0.2 also shows which mod loader a mod still needs. Every download comes from its author's own GitHub release.</p>
       <p class="section-desc">Each mod was reported to work on Tequila, which Phantom is based on, by players on <a href="https://portwatch-vi.xyz/mods/" target="_blank" rel="noopener noreferrer">PortWatch</a>. They have not been tested on Phantom yet. Mods are native code with full access to your PC, and they are for story mode only.</p>
       <div class="mod-grid">
         <!-- mods:start (written by scripts/update-mods.mjs) -->
@@ -870,7 +874,7 @@
           <span class="section-eyebrow">Loaders</span>
           <h3>VISE</h3>
           <p class="mod-by">by letilav0 · MIT</p>
-          <p>VI Script Extender: runs .asi plugins and Luau scripts. It comes with its own installer: download the Runner Bundle from its page, extract it and run Install-VISE.cmd.</p>
+          <p>VI Script Extender: runs .asi plugins and Luau scripts. In Phantom v1.0.2 or later, switch it on under Mods &gt; Installed: the launcher downloads and installs it. In older versions, use the Runner Bundle from its page and run Install-VISE.cmd.</p>
           <div class="btn-group"><a class="btn" href="https://github.com/letilav0/VISE" target="_blank" rel="noopener noreferrer" aria-label="VISE on GitHub">Author's page</a></div>
         </article>
         <article class="mod-card">
@@ -1053,7 +1057,7 @@
     </div>
 
     <footer>
-      <span>Phantom v1.0.1 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
+      <span>Phantom v1.0.2 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
       <span>No game files or proprietary runtime DLLs are hosted on this page.</span>
       <span>Built on open-source GPL-3.0-or-later upstream projects (Tequila, VK, Darner, Hustler, larp-more-better, LarpSandwich Native).</span>
     </footer>
