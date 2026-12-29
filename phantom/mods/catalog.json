@@ -38,7 +38,8 @@
       "homepage": "https://github.com/Alexr03/x3GPS",
       "version": "0.4.0",
       "updated_at": "2026-12-27",
-      "download_url": "https://github.com/Alexr03/x3GPS/releases/download/v0.4.0/x3GPS-v0.4.0.zip",
+      "download_url": "https://api.github.com/repos/Alexr03/x3GPS/releases/assets/949501277",
+      "browser_url": "https://github.com/Alexr03/x3GPS/releases/download/v0.4.0/x3GPS-v0.4.0.zip",
       "file_name": "x3GPS-v0.4.0.zip",
       "size": 163200,
       "sha256": "2a2ebcdefdaeb8c54829d0443dd2f50da02dbcfa996c72c4f758b77918eddb18"
@@ -56,7 +57,8 @@
       "homepage": "https://github.com/kAly-59/armor-over-jacket",
       "version": "1.1.1",
       "updated_at": "2026-12-28",
-      "download_url": "https://github.com/kAly-59/armor-over-jacket/releases/download/v1.1.1/ArmorOverJacket.dll",
+      "download_url": "https://api.github.com/repos/kAly-59/armor-over-jacket/releases/assets/959269775",
+      "browser_url": "https://github.com/kAly-59/armor-over-jacket/releases/download/v1.1.1/ArmorOverJacket.dll",
       "file_name": "ArmorOverJacket.dll",
       "size": 29696,
       "sha256": "85f2d0579c1fa801611d4579565159d02c5f8c9fad846d07e09292420fe1d24d"
@@ -74,7 +76,8 @@
       "homepage": "https://github.com/bwcon/vice-city-3d",
       "version": "1.0.1",
       "updated_at": "2026-12-28",
-      "download_url": "https://github.com/bwcon/vice-city-3d/releases/download/v1.0.1/ViceCity3D-1.0.1.zip",
+      "download_url": "https://api.github.com/repos/bwcon/vice-city-3d/releases/assets/959673945",
+      "browser_url": "https://github.com/bwcon/vice-city-3d/releases/download/v1.0.1/ViceCity3D-1.0.1.zip",
       "file_name": "ViceCity3D-1.0.1.zip",
       "size": 1025556,
       "sha256": "013aa0e1864321dd390b8f855589902be5311c10892576fd9bee90e42feb1ec0"
@@ -94,7 +97,8 @@
       "homepage": "https://github.com/Victorcin/NoMansSea",
       "version": "1.1.0",
       "updated_at": "2026-12-26",
-      "download_url": "https://github.com/Victorcin/NoMansSea/releases/download/v1.1.0/NoMansSea-1.1.0.zip",
+      "download_url": "https://api.github.com/repos/Victorcin/NoMansSea/releases/assets/944599975",
+      "browser_url": "https://github.com/Victorcin/NoMansSea/releases/download/v1.1.0/NoMansSea-1.1.0.zip",
       "file_name": "NoMansSea-1.1.0.zip",
       "size": 83010,
       "sha256": "ab187fd72276cf736ea0dd95dd4b3b32ee9aa9e2e9f00ca998a3a3b6fb4ecd5d"
@@ -114,7 +118,8 @@
       "homepage": "https://github.com/bwcon/vice-hud-meters",
       "version": "1.3.0",
       "updated_at": "2026-12-24",
-      "download_url": "https://github.com/bwcon/vice-hud-meters/releases/download/v1.3.0/HudMeters-1.3.0.zip",
+      "download_url": "https://api.github.com/repos/bwcon/vice-hud-meters/releases/assets/935781395",
+      "browser_url": "https://github.com/bwcon/vice-hud-meters/releases/download/v1.3.0/HudMeters-1.3.0.zip",
       "file_name": "HudMeters-1.3.0.zip",
       "size": 3731137,
       "sha256": "68b0557050579910f03250db0591027d5f84d0b01dc0dfb3d568180f75eccdcf"
@@ -134,7 +139,8 @@
       "homepage": "https://github.com/bwcon/vice-mission-replay",
       "version": "1.8.1",
       "updated_at": "2026-12-28",
-      "download_url": "https://github.com/bwcon/vice-mission-replay/releases/download/v1.8.1/MissionReplay-1.8.1.zip",
+      "download_url": "https://api.github.com/repos/bwcon/vice-mission-replay/releases/assets/957189264",
+      "browser_url": "https://github.com/bwcon/vice-mission-replay/releases/download/v1.8.1/MissionReplay-1.8.1.zip",
       "file_name": "MissionReplay-1.8.1.zip",
       "size": 681855,
       "sha256": "763fc28dcba6334de0ecd2ad575e8c9eb686c9c63d7c38d890f911f6ef1ba9b9"
@@ -155,7 +161,8 @@
       "homepage": "https://github.com/Suat-Gta/wled-lights",
       "version": "1.4",
       "updated_at": "2026-12-28",
-      "download_url": "https://github.com/Suat-Gta/wled-lights/releases/download/v1.4/WledLights.asi",
+      "download_url": "https://api.github.com/repos/Suat-Gta/wled-lights/releases/assets/960798799",
+      "browser_url": "https://github.com/Suat-Gta/wled-lights/releases/download/v1.4/WledLights.asi",
       "file_name": "WledLights.asi",
       "size": 390144,
       "sha256": "8b72ce7f354ddf7d69476e8b81d33ffe0d870568c752630e652d3dd6025d2181"
@@ -175,7 +182,8 @@
       "homepage": "https://github.com/nemojinn/subtitles-plus",
       "version": "1.1.0",
       "updated_at": "2026-12-29",
-      "download_url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.1.0/SubtitlesPlus-1.1.0.zip",
+      "download_url": "https://api.github.com/repos/nemojinn/subtitles-plus/releases/assets/961869117",
+      "browser_url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.1.0/SubtitlesPlus-1.1.0.zip",
       "file_name": "SubtitlesPlus-1.1.0.zip",
       "size": 68477234,
       "sha256": "a6e2a39b4b5efb37a473acfa111a525ca1dbf247d009b065434e9958c79fcc26"
@@ -195,7 +203,8 @@
       "homepage": "https://github.com/ttolerantss/ScooterFam",
       "version": "0.1.0",
       "updated_at": "2026-12-27",
-      "download_url": "https://github.com/ttolerantss/ScooterFam/releases/download/v0.1.0/ScooterFam-0.1.0.zip",
+      "download_url": "https://api.github.com/repos/ttolerantss/ScooterFam/releases/assets/957091733",
+      "browser_url": "https://github.com/ttolerantss/ScooterFam/releases/download/v0.1.0/ScooterFam-0.1.0.zip",
       "file_name": "ScooterFam-0.1.0.zip",
       "size": 153878,
       "sha256": "badbdebe4745c80f2f9171eb7199c27f59c0fd9154e00678de1f42ce0f92f5cf"
@@ -215,7 +224,8 @@
       "homepage": "https://github.com/andizla/true-hulls",
       "version": "1.0.0",
       "updated_at": "2026-12-28",
-      "download_url": "https://github.com/andizla/true-hulls/releases/download/v1.0.0/True-Hulls-1.0.0.zip",
+      "download_url": "https://api.github.com/repos/andizla/true-hulls/releases/assets/957725423",
+      "browser_url": "https://github.com/andizla/true-hulls/releases/download/v1.0.0/True-Hulls-1.0.0.zip",
       "file_name": "True-Hulls-1.0.0.zip",
       "size": 167795,
       "sha256": "0cf060ca482ed2c81107415314b8bc9be08cd43efabbcf416bbafa61a0c0d396"
@@ -235,7 +245,8 @@
       "homepage": "https://github.com/f0rreta/UnrestrictedCamera",
       "version": "1.0.0",
       "updated_at": "2026-12-27",
-      "download_url": "https://github.com/f0rreta/UnrestrictedCamera/releases/download/release/UnrestrictedCamera_1.0.0.zip",
+      "download_url": "https://api.github.com/repos/f0rreta/UnrestrictedCamera/releases/assets/952997907",
+      "browser_url": "https://github.com/f0rreta/UnrestrictedCamera/releases/download/release/UnrestrictedCamera_1.0.0.zip",
       "file_name": "UnrestrictedCamera_1.0.0.zip",
       "size": 96603,
       "sha256": "075cdf0200e773cb93ac2f787c7ae2592e4d4580d5bd63ad4e50ea3533a2f54d"
@@ -255,7 +266,8 @@
       "homepage": "https://github.com/f0rreta/BodySurgery",
       "version": "2.0.0",
       "updated_at": "2026-12-27",
-      "download_url": "https://github.com/f0rreta/BodySurgery/releases/download/v2.0.0/BodySurgery.2.0.0.zip",
+      "download_url": "https://api.github.com/repos/f0rreta/BodySurgery/releases/assets/953262477",
+      "browser_url": "https://github.com/f0rreta/BodySurgery/releases/download/v2.0.0/BodySurgery.2.0.0.zip",
       "file_name": "BodySurgery.2.0.0.zip",
       "size": 42327,
       "sha256": "0d2583a2df5940fa5eb9e623ef66b9699d61b1729015797e6871ec8898e86d41"
@@ -275,7 +287,8 @@
       "homepage": "https://github.com/f0rreta/CaloriesEditor",
       "version": "2026-12-27",
       "updated_at": "2026-12-27",
-      "download_url": "https://github.com/f0rreta/CaloriesEditor/releases/download/release/CaloriesEditor.zip",
+      "download_url": "https://api.github.com/repos/f0rreta/CaloriesEditor/releases/assets/953327969",
+      "browser_url": "https://github.com/f0rreta/CaloriesEditor/releases/download/release/CaloriesEditor.zip",
       "file_name": "CaloriesEditor.zip",
       "size": 99843,
       "sha256": "ebd1cd0cfebe4524778d5b4f9c6edcee8021ef875aaeff5a31e016ddfb8d432b"
@@ -295,7 +308,8 @@
       "homepage": "https://github.com/BlackPaw21/Flamingo",
       "version": "1.3.0",
       "updated_at": "2026-12-26",
-      "download_url": "https://github.com/BlackPaw21/Flamingo/releases/download/v1.3.0/flamingo.luau",
+      "download_url": "https://api.github.com/repos/BlackPaw21/Flamingo/releases/assets/946649408",
+      "browser_url": "https://github.com/BlackPaw21/Flamingo/releases/download/v1.3.0/flamingo.luau",
       "file_name": "flamingo.luau",
       "size": 51938,
       "sha256": "224e7edd86d1a41eebc27312984ce1fc06b427858612cd100691d444a06d473c"
@@ -315,7 +329,8 @@
       "homepage": "https://github.com/grosskeks/Snake",
       "version": "1.0.1",
       "updated_at": "2026-12-28",
-      "download_url": "https://github.com/grosskeks/Snake/releases/download/1.0.1/snake.zip",
+      "download_url": "https://api.github.com/repos/grosskeks/Snake/releases/assets/958595466",
+      "browser_url": "https://github.com/grosskeks/Snake/releases/download/1.0.1/snake.zip",
       "file_name": "snake.zip",
       "size": 773900,
       "sha256": "0c9616caac45c4f2aa98cb8bc57b1bd81ba509777175f956c827ecc994cdc1dd"
@@ -336,7 +351,8 @@
       "homepage": "https://github.com/dumpsabfuck/gta6-lastfm",
       "version": "1.4.0",
       "updated_at": "2026-12-26",
-      "download_url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.4.0/gta6-lastfm.zip",
+      "download_url": "https://api.github.com/repos/dumpsabfuck/gta6-lastfm/releases/assets/948421242",
+      "browser_url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.4.0/gta6-lastfm.zip",
       "file_name": "gta6-lastfm.zip",
       "size": 953549,
       "sha256": "43345f5f710a6c05c9582e51c8cd9d55ef172dcebdad12fccd64cebd2b1f381f"
@@ -356,7 +372,8 @@
       "homepage": "https://github.com/nocturnalworship5-glitch/gta6-adaptive-fps-guardian",
       "version": "1.0.1",
       "updated_at": "2026-12-26",
-      "download_url": "https://github.com/nocturnalworship5-glitch/gta6-adaptive-fps-guardian/releases/download/v1.0.1/adaptive_fps_guardian.luau",
+      "download_url": "https://api.github.com/repos/nocturnalworship5-glitch/gta6-adaptive-fps-guardian/releases/assets/943980307",
+      "browser_url": "https://github.com/nocturnalworship5-glitch/gta6-adaptive-fps-guardian/releases/download/v1.0.1/adaptive_fps_guardian.luau",
       "file_name": "adaptive_fps_guardian.luau",
       "size": 45783,
       "sha256": "69f809a5cbfab26c1b2665f709ee285cbf0500d79b165b2ef599453d99d87355"
