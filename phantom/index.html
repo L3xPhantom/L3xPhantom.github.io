@@ -238,7 +238,7 @@
     }
     .progress-fill {
       height: 100%;
-      width: 97.4%;
+      width: 99.1%;
       border-radius: 999px;
       background: linear-gradient(90deg, var(--teal) 0%, var(--blue) 48%, var(--violet) 100%);
       position: relative;
@@ -420,7 +420,7 @@
 
     .metrics-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
       margin-top: 18px;
     }
@@ -678,12 +678,12 @@
           </div>
         </div>
         <div class="score-box">
-          <div class="score-num">97.4<span>%</span></div>
-          <div class="score-sub">Playable · v1.0.4 Phantom</div>
+          <div class="score-num">99.1<span>%</span></div>
+          <div class="score-sub" title="25,752 of the 25,985 shader containers in the game's files, measured on December 29, 2026">Game shaders translated · v1.0.5</div>
         </div>
       </div>
 
-      <div class="progress-shell" role="progressbar" aria-label="Compatibility progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="97.4" aria-valuetext="97.4%">
+      <div class="progress-shell" role="progressbar" aria-label="Game shaders translated" aria-valuemin="0" aria-valuemax="100" aria-valuenow="99.1" aria-valuetext="99.1%">
         <div class="progress-fill"></div>
         <div class="progress-ticks" aria-hidden="true">
           <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -691,13 +691,12 @@
         </div>
       </div>
 
-      <div class="milestones">
-        <div class="milestone done"><div class="pct">6%</div><div class="lbl"><span class="dot"></span>Exe runs</div></div>
-        <div class="milestone done"><div class="pct">12%</div><div class="lbl"><span class="dot"></span>First frame</div></div>
-        <div class="milestone done"><div class="pct">18%</div><div class="lbl"><span class="dot"></span>Main menu</div></div>
-        <div class="milestone done"><div class="pct">24%</div><div class="lbl"><span class="dot"></span>In the world</div></div>
-        <div class="milestone done"><div class="pct">30%</div><div class="lbl"><span class="dot"></span>Playable</div></div>
-        <div class="milestone end"><div class="pct">100%</div><div class="lbl">Complete</div></div>
+      <div class="milestones compact">
+        <div class="milestone done"><div class="lbl"><span class="dot"></span>Exe runs</div></div>
+        <div class="milestone done"><div class="lbl"><span class="dot"></span>First frame</div></div>
+        <div class="milestone done"><div class="lbl"><span class="dot"></span>Main menu</div></div>
+        <div class="milestone done"><div class="lbl"><span class="dot"></span>In the world</div></div>
+        <div class="milestone done"><div class="lbl"><span class="dot"></span>Playable</div></div>
       </div>
 
       <div class="hero-chips">
@@ -707,7 +706,7 @@
           <span class="chip">Native PC Renderer</span>
           <span class="chip">Classic Translation Layer</span>
         </div>
-        <a class="btn grad" href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">Download Phantom v1.0.4</a>
+        <a class="btn grad" href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">Download Phantom v1.0.5</a>
       </div>
     </section>
 
@@ -735,12 +734,12 @@
               <img src="assets/phantom-avatar.png" alt="" />
               <div>
                 <div class="repo-name">phantom <span style="font-size:12px;color:var(--pink);font-weight:700;">PUBLIC</span></div>
-                <div class="repo-slug">L3xPhantom/phantom-source · v1.0.4</div>
+                <div class="repo-slug">L3xPhantom/phantom-source · v1.0.5</div>
               </div>
             </div>
             <div class="score-box">
-              <div class="score-num" style="font-size:32px;">97.4<span>%</span></div>
-              <div class="score-sub">Playable</div>
+              <div class="score-num" style="font-size:32px;">99.1<span>%</span></div>
+              <div class="score-sub">Game shaders translated</div>
             </div>
           </div>
 
@@ -755,7 +754,7 @@
             </div>
           </div>
 
-          <div class="progress-shell" style="height:18px;" role="progressbar" aria-label="Phantom v1.0.4 build progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="97.4" aria-valuetext="97.4%">
+          <div class="progress-shell" style="height:18px;" role="progressbar" aria-label="Game shaders translated by Phantom v1.0.5" aria-valuemin="0" aria-valuemax="100" aria-valuenow="99.1" aria-valuetext="99.1%">
             <div class="progress-fill"></div>
             <div class="progress-ticks" aria-hidden="true">
               <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -773,18 +772,15 @@
 
           <div class="metrics-grid">
             <div>
-              <div class="metric-head"><span>Native frame rate</span><strong>30.1 fps (no Frame Gen)</strong></div>
-              <div class="metric-bar" aria-hidden="true"><div style="width:94%;"></div></div>
+              <div class="metric-head"><span>Frame rate at 1080p</span><strong>24–27 fps (no Frame Gen)</strong></div>
+              <div class="metric-bar" aria-hidden="true"><div style="width:83%;"></div></div>
             </div>
             <div>
-              <div class="metric-head"><span>Graphical fidelity</span><strong>94%</strong></div>
-              <div class="metric-bar" aria-hidden="true"><div style="width:94%;"></div></div>
-            </div>
-            <div>
-              <div class="metric-head"><span>Memory use</span><strong>10.3 GB video | 12 GB RAM</strong></div>
-              <div class="metric-bar" aria-hidden="true"><div style="width:82%;"></div></div>
+              <div class="metric-head"><span>Memory use, at most</span><strong>7.3 GB video | 7 GB RAM</strong></div>
+              <div class="metric-bar" aria-hidden="true"><div style="width:91%;"></div></div>
             </div>
           </div>
+          <p class="access-note">Measured in Classic on one PC: RTX 5060 Ti 8 GB, Ryzen 5 8400F, 16 GB RAM, Series S mode. The frame rate is one place in the world with DLSS Quality. It drops lower in heavy scenes.</p>
 
           <div class="card-actions">
             <div class="btn-group">
@@ -803,12 +799,12 @@
     <section class="two-col" id="download">
       <article class="info-card">
         <h2>Download and Install</h2>
-        <p>v1.0.4 was tested on one PC with an NVIDIA RTX card. AMD and Intel cards were not tested and can crash. Phantom is free. The program and its <a href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">source code</a> are on GitHub under GPL-3.0-or-later.</p>
+        <p>v1.0.5 was tested on one PC with an NVIDIA RTX card. AMD and Intel cards were not tested and can crash. Phantom is free. The program and its <a href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">source code</a> are on GitHub under GPL-3.0-or-later.</p>
         <ul>
           <li><strong>Step 1:</strong> Download <code>phantom-win64.zip</code> from <a href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">the newest release</a>.</li>
           <li><strong>Step 2:</strong> Extract it to a folder of its own, not into the game folder.</li>
           <li><strong>Step 3:</strong> Run <code>phantom-launcher.exe</code>, select your game folder, and install what the Runtimes tab asks for. The launcher finds later updates itself.</li>
-          <li><strong>Step 4:</strong> Press <strong>Play</strong>. The first time, the shaders are prepared before the game. It can take 10 minutes or more, then the game starts by itself.</li>
+          <li><strong>Step 4:</strong> Press <strong>Play</strong>. The first time, all shaders are prepared before the game. This can take an hour or more, then the game starts by itself.</li>
         </ul>
       </article>
 
@@ -1061,7 +1057,7 @@
     </div>
 
     <footer>
-      <span>Phantom v1.0.4 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
+      <span>Phantom v1.0.5 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
       <span>No game files or proprietary runtime DLLs are hosted on this page.</span>
       <span>Built on open-source GPL-3.0-or-later upstream projects (Tequila, VK, Darner, Hustler, larp-more-better, LarpSandwich Native).</span>
     </footer>
