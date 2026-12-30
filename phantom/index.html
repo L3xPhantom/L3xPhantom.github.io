@@ -569,6 +569,15 @@
     .mod-card h3 { font-size: 16px; color: var(--fg); overflow-wrap: anywhere; }
     .mod-card .mod-by { font-size: 12px; }
     .mod-card .mod-needs strong { color: var(--fg); }
+    .mod-tested {
+      align-self: flex-start;
+      padding: 2px 9px;
+      border: 1px solid var(--green);
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--green);
+    }
     .mod-card .btn-group { margin-top: auto; padding-top: 10px; }
     .est-box {
       margin-top: 14px;
@@ -679,7 +688,7 @@
         </div>
         <div class="score-box">
           <div class="score-num">99.1<span>%</span></div>
-          <div class="score-sub" title="25,752 of the 25,985 shader containers in the game's files, measured on December 29, 2026">Game shaders translated · v1.0.8</div>
+          <div class="score-sub" title="25,752 of the 25,985 shader containers in the game's files, measured on December 29, 2026">Game shaders translated · v1.0.9</div>
         </div>
       </div>
 
@@ -706,7 +715,7 @@
           <span class="chip">Native PC Renderer</span>
           <span class="chip">Classic Translation Layer</span>
         </div>
-        <a class="btn grad" href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">Download Phantom v1.0.8</a>
+        <a class="btn grad" href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">Download Phantom v1.0.9</a>
       </div>
     </section>
 
@@ -734,7 +743,7 @@
               <img src="assets/phantom-avatar.png" alt="" />
               <div>
                 <div class="repo-name">phantom <span style="font-size:12px;color:var(--pink);font-weight:700;">PUBLIC</span></div>
-                <div class="repo-slug">L3xPhantom/phantom-source · v1.0.8</div>
+                <div class="repo-slug">L3xPhantom/phantom-source · v1.0.9</div>
               </div>
             </div>
             <div class="score-box">
@@ -754,7 +763,7 @@
             </div>
           </div>
 
-          <div class="progress-shell" style="height:18px;" role="progressbar" aria-label="Game shaders translated by Phantom v1.0.8" aria-valuemin="0" aria-valuemax="100" aria-valuenow="99.1" aria-valuetext="99.1%">
+          <div class="progress-shell" style="height:18px;" role="progressbar" aria-label="Game shaders translated by Phantom v1.0.9" aria-valuemin="0" aria-valuemax="100" aria-valuenow="99.1" aria-valuetext="99.1%">
             <div class="progress-fill"></div>
             <div class="progress-ticks" aria-hidden="true">
               <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -799,7 +808,7 @@
     <section class="two-col" id="download">
       <article class="info-card">
         <h2>Download and Install</h2>
-        <p>v1.0.8 was tested on one PC with an NVIDIA RTX card. AMD and Intel cards were not tested and can crash. Phantom is free. The program and its <a href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">source code</a> are on GitHub under GPL-3.0-or-later.</p>
+        <p>v1.0.9 was tested on one PC with an NVIDIA RTX card. AMD and Intel cards were not tested and can crash. Phantom is free. The program and its <a href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">source code</a> are on GitHub under GPL-3.0-or-later.</p>
         <ul>
           <li><strong>Step 1:</strong> Download <code>phantom-win64.zip</code> from <a href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">the newest release</a>.</li>
           <li><strong>Step 2:</strong> Extract it to a folder of its own, not into the game folder.</li>
@@ -865,7 +874,7 @@
       <span class="section-eyebrow">Mods</span>
       <h2 class="section-title">Mods for Phantom</h2>
       <p class="section-desc">Install them from the launcher: open <strong>Marketplace</strong>, press <strong>Install</strong>, then switch each mod on or off there or under <strong>Mods</strong>. Phantom v1.0.2 also shows which mod loader a mod still needs. Every download comes from its author's own GitHub release.</p>
-      <p class="section-desc">Each mod was reported to work on another build by players on <a href="https://portwatch-vi.xyz/mods/" target="_blank" rel="noopener noreferrer">PortWatch</a>. They have not been tested on Phantom yet. Mods are native code with full access to your PC, and they are for story mode only.</p>
+      <p class="section-desc">Each mod was reported to work on another build by players on <a href="https://portwatch-vi.xyz/mods/" target="_blank" rel="noopener noreferrer">PortWatch</a>. Those marked <strong>Tested</strong> were also started on Phantom, in the classic version: the game loaded them without an error, though not everything in them was tried. The others have not been tested on Phantom yet. Mods are native code with full access to your PC, and they are for story mode only.</p>
       <div class="mod-grid">
         <!-- mods:start (written by scripts/update-mods.mjs) -->
         <article class="mod-card">
@@ -873,6 +882,7 @@
           <span class="section-eyebrow">Loaders</span>
           <h3>VISE</h3>
           <p class="mod-by">by letilav0 · MIT</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>VI Script Extender: runs .asi plugins and Luau scripts. In Phantom v1.0.2 or later, switch it on under Mods &gt; Installed: the launcher downloads and installs it. In older versions, use the Runner Bundle from its page and run Install-VISE.cmd.</p>
           <div class="btn-group"><a class="btn" href="https://github.com/letilav0/VISE" target="_blank" rel="noopener noreferrer" aria-label="VISE on GitHub">Author's page</a></div>
         </article>
@@ -889,6 +899,7 @@
           <span class="section-eyebrow">Fixes</span>
           <h3>x3GPS</h3>
           <p class="mod-by">by Alexr03 · v0.4.0 · 164 KB · MIT</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>Better GPS navigation, with turn signs on the road and an adjustable minimap zoom.</p>
           <div class="btn-group"><a class="btn" href="https://github.com/Alexr03/x3GPS/releases/download/v0.4.0/x3GPS-v0.4.0.zip" rel="noopener noreferrer" aria-label="Download x3GPS">Download</a><a class="btn" href="https://github.com/Alexr03/x3GPS" target="_blank" rel="noopener noreferrer" aria-label="x3GPS on GitHub">Author's page</a></div>
         </article>
@@ -897,6 +908,7 @@
           <span class="section-eyebrow">Fixes</span>
           <h3>Jacket Over Armor</h3>
           <p class="mod-by">by kAly-59 · v1.2.0 · 31 KB · MIT</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>Keeps your jacket on while you wear body armor.</p>
           <div class="btn-group"><a class="btn" href="https://github.com/kAly-59/armor-over-jacket/releases/download/v1.2.0/ArmorOverJacket.dll" rel="noopener noreferrer" aria-label="Download Jacket Over Armor">Download</a><a class="btn" href="https://github.com/kAly-59/armor-over-jacket" target="_blank" rel="noopener noreferrer" aria-label="Jacket Over Armor on GitHub">Author's page</a></div>
         </article>
@@ -976,6 +988,7 @@
           <span class="section-eyebrow">Gameplay</span>
           <h3>Unrestricted Camera</h3>
           <p class="mod-by">by f0rreta · v1.0.0 · 97 KB · MIT</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>Removes camera restrictions in some situations.</p>
           <p class="mod-needs"><strong>Needs:</strong> VISE 0.9.0 or newer</p>
           <div class="btn-group"><a class="btn" href="https://github.com/f0rreta/UnrestrictedCamera/releases/download/release/UnrestrictedCamera_1.0.0.zip" rel="noopener noreferrer" aria-label="Download Unrestricted Camera">Download</a><a class="btn" href="https://github.com/f0rreta/UnrestrictedCamera" target="_blank" rel="noopener noreferrer" aria-label="Unrestricted Camera on GitHub">Author's page</a></div>
@@ -1012,6 +1025,7 @@
           <span class="section-eyebrow">Extras</span>
           <h3>Serpent</h3>
           <p class="mod-by">by grosskeks · v1.0.1 · 774 KB · MIT</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>A game of snake as an app on the phone in the game.</p>
           <p class="mod-needs"><strong>Needs:</strong> VISE</p>
           <div class="btn-group"><a class="btn" href="https://github.com/grosskeks/Snake/releases/download/1.0.1/snake.zip" rel="noopener noreferrer" aria-label="Download Serpent">Download</a><a class="btn" href="https://github.com/grosskeks/Snake" target="_blank" rel="noopener noreferrer" aria-label="Serpent on GitHub">Author's page</a></div>
@@ -1039,6 +1053,7 @@
           <span class="section-eyebrow">Fixes</span>
           <h3>Vice Patch</h3>
           <p class="mod-by">by HexAbyss · v1.3.1 · 505 KB · MIT</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>An Exit game row and a Mods page in the pause menu, and switches for the game's screen filters. It asks before it updates itself.</p>
           <div class="btn-group"><a class="btn" href="https://github.com/HexAbyss/vice-patch/releases/download/v1.3.1/VicePatch.zip" rel="noopener noreferrer" aria-label="Download Vice Patch">Download</a><a class="btn" href="https://github.com/HexAbyss/vice-patch" target="_blank" rel="noopener noreferrer" aria-label="Vice Patch on GitHub">Author's page</a></div>
         </article>
@@ -1047,6 +1062,7 @@
           <span class="section-eyebrow">Menus and HUD</span>
           <h3>VI-CopBlips</h3>
           <p class="mod-by">by IkBrian · v1.3.0 · 208 KB · MIT</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>Brings the red and blue police dots back to the minimap.</p>
           <p class="mod-needs"><strong>Needs:</strong> VISE 0.6.2 or newer</p>
           <div class="btn-group"><a class="btn" href="https://github.com/IkBrian/VI-CopBlips/releases/download/v1.3.0/VI-CopBlips.asi" rel="noopener noreferrer" aria-label="Download VI-CopBlips">Download</a><a class="btn" href="https://github.com/IkBrian/VI-CopBlips" target="_blank" rel="noopener noreferrer" aria-label="VI-CopBlips on GitHub">Author's page</a></div>
@@ -1065,6 +1081,7 @@
           <span class="section-eyebrow">Graphics</span>
           <h3>nofilter</h3>
           <p class="mod-by">by keiranross · v1.2.0 · 13 KB · GPL-3.0</p>
+          <span class="mod-tested">Tested on Phantom v1.0.9</span>
           <p>Takes the game's screen filters off: the dark vignette and the yellow-green tint.</p>
           <p class="mod-needs"><strong>Needs:</strong> VISE 0.4.0 or newer</p>
           <div class="btn-group"><a class="btn" href="https://github.com/keiranross/nofilter/releases/download/v1.2.0/nofilter.luau" rel="noopener noreferrer" aria-label="Download nofilter">Download</a><a class="btn" href="https://github.com/keiranross/nofilter" target="_blank" rel="noopener noreferrer" aria-label="nofilter on GitHub">Author's page</a></div>
@@ -1182,7 +1199,7 @@
     </div>
 
     <footer>
-      <span>Phantom v1.0.8 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
+      <span>Phantom v1.0.9 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
       <span>No game files or proprietary runtime DLLs are hosted on this page.</span>
       <span>Built on open-source GPL-3.0-or-later upstream projects (Tequila, VK, Darner, Hustler, larp-more-better, LarpSandwich Native).</span>
     </footer>
