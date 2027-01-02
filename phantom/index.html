@@ -21,7 +21,7 @@
     html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body { font: 400 16px/1.6 Archivo, "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--fg); overflow-wrap: break-word; }
     a { color: inherit; }
-    a:focus-visible, select:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
     h1, h2, h3, .figure { font-stretch: 75%; font-weight: 800; line-height: 1.04; letter-spacing: -0.01em; text-wrap: balance; }
     h2 { font-size: clamp(32px, 5vw, 48px); }
     code { font: 0.92em Consolas, monospace; color: var(--fg); }
@@ -67,9 +67,7 @@
     .panel { align-self: start; padding: 26px; border-radius: 10px; background: var(--surface); }
     .panel h3 { font-size: 26px; }
     .panel p { margin-top: 10px; color: var(--fg-muted); font-size: 15px; }
-    .panel label { display: grid; gap: 6px; margin-top: 16px; font-size: 14px; color: var(--fg-muted); }
-    .panel select { width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--raised); color: var(--fg); font: inherit; font-size: 15px; }
-    .panel .est-result { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line-strong); color: var(--fg); }
+    .panel .btn { margin-top: 18px; }
 
     .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; margin-top: 32px; }
     .shots figure:first-child { grid-column: 1 / -1; }
@@ -115,7 +113,7 @@
         <a href="#download">Download</a>
         <a href="#launcher">Launcher</a>
         <a href="#mods">Mods</a>
-        <a href="#estimator">FPS</a>
+        <a href="pc/">Find my PC</a>
       </nav>
       <nav aria-label="Elsewhere">
         <a href="https://fluxer.gg/QEjDUBkd" target="_blank" rel="noopener noreferrer">Fluxer</a>
@@ -130,7 +128,7 @@
         <h1>Your copy, on your PC.</h1>
         <p>Phantom is a free, open-source Windows runtime and launcher. You bring your own copy of the game.</p>
         <div class="actions">
-          <a class="btn play" href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">Download Phantom v1.2.8</a>
+          <a class="btn play" href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">Download Phantom v1.2.9</a>
           <a class="btn large" href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">Source code</a>
         </div>
       </div>
@@ -161,24 +159,8 @@
       </div>
       <div class="panel" id="estimator">
         <h3>How fast will it run?</h3>
-        <p>Rough estimates by graphics card. They count rendered frames only, without Frame Generation.</p>
-          <label for="gpu-select">Graphics card
-            <select id="gpu-select">
-              <option value="entry">RTX 3060 / 4060 (8 GB)</option>
-              <option value="mid" selected>RTX 4070 / 4070 SUPER (12 GB)</option>
-              <option value="high">RTX 4080 / 4090 / 5080 (16 GB+)</option>
-            </select>
-          </label>
-          <label for="mode-select">Renderer
-            <select id="mode-select">
-              <option value="native" selected>Native PC Renderer (DLSS Quality)</option>
-              <option value="native_dlaa">Native PC Renderer (DLAA)</option>
-              <option value="classic">Classic Translation Layer</option>
-            </select>
-          </label>
-        <p class="est-result" id="est-out" aria-live="polite">
-          Expected native FPS: <strong>45–62 FPS</strong> at 1440p (Series X / PS5 Pro preset, Ray Reconstruction enabled).
-        </p>
+        <p>Pick your graphics card and processor, and see what Phantom's own benchmark measured on PCs like yours. You can send the result of your PC too.</p>
+        <a class="btn" href="pc/">Find my PC</a>
       </div>
     </section>
 
@@ -545,38 +527,10 @@
     </section>
 
     <footer class="wrap">
-      <span>Phantom v1.2.8 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
+      <span>Phantom v1.2.9 · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later</span>
       <span>No game files or proprietary runtime DLLs are hosted on this page.</span>
       <span>Built on open-source GPL-3.0-or-later upstream projects (Tequila, VK, Darner, Hustler, larp-more-better, LarpSandwich Native).</span>
     </footer>
   </main>
-
-  <script>
-    const gpuEl = document.getElementById('gpu-select')
-    const modeEl = document.getElementById('mode-select')
-    const outEl = document.getElementById('est-out')
-    const table = {
-      entry: {
-        native: 'Expected native FPS: <strong>34–48 FPS</strong> at 1080p/1440p (Series S profile recommended for 8 GB VRAM).',
-        native_dlaa: 'Expected native FPS: <strong>28–38 FPS</strong> at 1080p DLAA (Series S profile).',
-        classic: 'Expected native FPS: <strong>30–44 FPS</strong> at 1080p with shader cache pre-built.'
-      },
-      mid: {
-        native: 'Expected native FPS: <strong>45–62 FPS</strong> at 1440p (Series X / PS5 Pro preset, Ray Reconstruction enabled).',
-        native_dlaa: 'Expected native FPS: <strong>36–50 FPS</strong> at 1440p DLAA (Ray Reconstruction enabled).',
-        classic: 'Expected native FPS: <strong>42–56 FPS</strong> at 1440p with Hybrid P/E-core scheduling.'
-      },
-      high: {
-        native: 'Expected native FPS: <strong>68–95 FPS</strong> at 1440p/4K (Max Ray Tracing + Ray Reconstruction).',
-        native_dlaa: 'Expected native FPS: <strong>52–74 FPS</strong> at 4K DLAA (Max Ray Tracing).',
-        classic: 'Expected native FPS: <strong>58–78 FPS</strong> at 1440p/4K with Fat LTO AVX2.'
-      }
-    }
-    function refreshEst() {
-      outEl.innerHTML = table[gpuEl.value][modeEl.value]
-    }
-    gpuEl.addEventListener('change', refreshEst)
-    modeEl.addEventListener('change', refreshEst)
-  </script>
 </body>
 </html>

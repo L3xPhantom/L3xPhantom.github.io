@@ -1,0 +1,5 @@
+{
+  "results": [
+    { "gpu": "RTX 5060 Ti 8 GB", "cpu": "Ryzen 5 8400F", "ram": 16, "version": "1.2.9", "screen": "1920x1080", "upscaler": "DLSS Quality", "console": "Series S", "fps": 33.0, "low1": 24.0 }
+  ]
+}

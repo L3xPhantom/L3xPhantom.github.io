@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d1c" />
+  <title>Find my PC · Phantom</title>
+  <meta name="description" content="What Phantom's own benchmark measured on PCs like yours. No estimates." />
+  <link rel="icon" type="image/png" href="../assets/phantom-avatar.png" />
+  <style>
+    /* The colours and letters of the main page (../index.html). */
+    @font-face { font-family: Archivo; src: url("../assets/archivo-latin.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+    :root {
+      color-scheme: dark;
+      --bg: #0b0d1c; --raised: #12152a; --surface: #1c203b; --hover: #282d4e;
+      --line: #2c3154; --line-strong: #6069a0;
+      --fg: #f2f1fb; --fg-muted: #b8bcd6; --fg-dim: #9a9fc0;
+      --accent: #5fe9f5; --ok: #7ff0a6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font: 400 16px/1.6 Archivo, "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--fg); overflow-wrap: break-word; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+    h1, h2, h3, .figure { font-stretch: 75%; font-weight: 800; line-height: 1.04; letter-spacing: -0.01em; text-wrap: balance; }
+    h1 { font-size: clamp(46px, 7vw, 76px); }
+    h2 { font-size: clamp(30px, 4.4vw, 42px); }
+    h3 { font-size: 26px; }
+    code { font: 0.92em Consolas, monospace; color: var(--fg); }
+    .wrap { max-width: 1200px; margin: 0 auto; padding-left: 28px; padding-right: 28px; }
+    .skip-link { position: absolute; left: 12px; top: -100px; z-index: 50; padding: 12px 16px; border-radius: 6px; background: var(--fg); color: var(--bg); }
+    .skip-link:focus { top: 12px; }
+    .topbar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; min-height: 76px; }
+    .logo { display: flex; align-items: center; gap: 4px; }
+    .logo img { width: 156px; height: auto; }
+    .logo img:first-child { width: 88px; }
+    .topbar nav { display: flex; flex-wrap: wrap; gap: 0 22px; }
+    .topbar nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 550; text-decoration: none; }
+    .topbar nav a:hover, .topbar nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
+    .lead { max-width: 68ch; margin-top: 12px; color: var(--fg-muted); }
+    main > section { padding-top: 64px; }
+    main > section:first-child { padding-top: 36px; }
+
+    .finder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); gap: 24px 48px; margin-top: 32px; }
+    label { display: grid; gap: 6px; font-size: 14px; color: var(--fg-muted); }
+    label + label { margin-top: 16px; }
+    select, textarea { width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--raised); color: var(--fg); font: inherit; font-size: 15px; }
+    textarea { min-height: 120px; resize: vertical; font: 13px/1.5 Consolas, monospace; }
+    .answer { min-height: 250px; padding: 28px; border-radius: 10px; background: var(--surface); }
+    .figure { font-size: 84px; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .figure small { font-size: 0.4em; color: var(--fg-muted); }
+    .answer p { margin-top: 10px; color: var(--fg-muted); font-size: 15px; }
+    .answer .low { color: var(--fg); font-size: 18px; }
+    .more { display: grid; gap: 10px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line-strong); list-style: none; font-size: 15px; }
+    .more li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; }
+    .more b { font-variant-numeric: tabular-nums; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 18px; padding: 8px 20px; border: 0; border-radius: 6px; background: var(--hover); color: var(--fg); font: inherit; font-size: 15px; font-weight: 650; text-decoration: none; cursor: pointer; }
+    .btn:hover { background: var(--line-strong); }
+
+    .scroll { margin-top: 24px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+    th, td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+    th { font-size: 13.5px; font-weight: 600; color: var(--fg-dim); }
+    td.n, th.n { text-align: right; }
+    td.n:not(:last-child) { font-weight: 700; }
+
+    .two { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px 56px; }
+    ol.steps { display: grid; gap: 18px; margin-top: 26px; list-style: none; counter-reset: step; }
+    ol.steps li { display: grid; grid-template-columns: 44px minmax(0, 1fr); counter-increment: step; }
+    ol.steps li::before { content: counter(step); font-size: 34px; line-height: 1; font-stretch: 75%; font-weight: 800; color: var(--accent); }
+    .panel { align-self: start; padding: 26px; border-radius: 10px; background: var(--surface); }
+    .panel p { margin: 10px 0 16px; color: var(--fg-muted); font-size: 15px; }
+    .panel output { display: block; margin-top: 12px; font-size: 15px; }
+    footer { margin-top: 80px !important; padding-top: 28px; padding-bottom: 56px; font-size: 13.5px; color: var(--fg-dim); }
+
+    @media (max-width: 860px) { .finder, .two { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 480px) { .wrap { padding-left: 18px; padding-right: 18px; } .answer, .panel { padding: 20px; } .figure { font-size: 68px; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="../" aria-label="Phantom"><img src="../assets/ghost.webp" width="600" height="600" alt="" /><img src="../assets/phantom-name.webp" width="686" height="132" alt="" /></a>
+      <nav aria-label="Pages">
+        <a href="../#download">Download</a>
+        <a href="../#launcher">Launcher</a>
+        <a href="../#mods">Mods</a>
+        <a href="./" aria-current="page">Find my PC</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section>
+      <h1>Find my PC</h1>
+      <p class="lead">Pick your graphics card and processor. You see what Phantom's own benchmark measured on PCs like yours. Nothing here is an estimate.</p>
+      <div class="finder">
+        <div>
+          <label for="gpu">Graphics card <select id="gpu"></select></label>
+          <label for="cpu">Processor <select id="cpu"></select></label>
+        </div>
+        <div class="answer" id="answer" aria-live="polite"><p>Loading the results…</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>All results</h2>
+      <div id="all"></div>
+    </section>
+
+    <section class="two" id="send">
+      <div>
+        <h2>Measure your PC</h2>
+        <p class="lead">You need Phantom v1.2.9 or newer with the Native renderer. The benchmark of older versions is not the same.</p>
+        <ol class="steps">
+          <li><span>In the game press <strong>F1</strong> and open <strong>Quick tools</strong>, then <strong>Settings advisor</strong>.</span></li>
+          <li><span>Choose <strong>Maximum FPS, Run benchmark</strong>. The plan shows about how long it takes. Start it and leave the PC alone.</span></li>
+          <li><span>The game restarts with a copy of your save. A camera flies the same way through the city once for every setting, at noon, without Frame Generation. Then it brings you back to your own game.</span></li>
+          <li><span>Press <strong>Win + R</strong>, enter <code>%LOCALAPPDATA%\VIper\data\benchmark\7952987A</code> and open <code>benchmark.txt</code>.</span></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h3>Send your result</h3>
+        <p>Paste the whole text of <code>benchmark.txt</code>. This page reads it on your PC and sends nothing. The button opens a form on GitHub, where you look at it once more. What you post there is public.</p>
+        <label for="text">benchmark.txt <textarea id="text" spellcheck="false" autocomplete="off"></textarea></label>
+        <output id="read" for="text"></output>
+        <a class="btn" id="form" target="_blank" rel="noopener noreferrer">Open the form on GitHub</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>What the numbers mean</h2>
+      <p class="lead">FPS is the average of all frames of the flight. 1% low is what the slowest hundredth of the frames came to, so it shows how smooth it feels. Every PC flies the same way with the best picture of the benchmark: DLSS Quality, full textures, and all people and cars.</p>
+      <p class="lead">Results differ a little from run to run. Only those with the same resolution and console profile can be compared. We look at each result before it goes on the page.</p>
+    </section>
+
+    <footer>Phantom · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later · The idea of finding your PC among measured ones comes from <a href="https://leonidatestlab.online/" target="_blank" rel="noopener noreferrer">Leonida Test Lab</a>.</footer>
+  </main>
+
+  <script type="module">
+    import { CARDS, PROCESSORS, usable, picture, grouped, find, names, readBenchmark, formAddress } from './finder.js'
+
+    const at = (id) => document.getElementById(id)
+    const el = (tag, props = {}, ...inside) => { const e = Object.assign(document.createElement(tag), props); e.append(...inside); return e }
+    const whole = (v) => String(Math.round(v))
+    const measures = (n) => (n === 1 ? '1 result' : `average of ${n} results`)
+    const gpu = at('gpu'), cpu = at('cpu')
+    let rows = []
+
+    function fill(select, { measured, others }, first) {
+      const group = (label, list) => (list.length ? [el('optgroup', { label }, ...list.map((name) => el('option', { value: name }, name)))] : [])
+      select.replaceChildren(el('option', { value: '' }, first), ...group('With results', measured), ...group(measured.length ? 'No result yet' : 'All', others))
+    }
+
+    function sendButton(text) { return el('a', { className: 'btn', href: '#send' }, text) }
+
+    function answer() {
+      const box = at('answer')
+      if (!gpu.value || !cpu.value) return box.replaceChildren(el('h3', {}, 'Pick both, and the answer is here.'), el('p', {}, `${rows.length === 1 ? '1 result' : `${rows.length} results`} so far.`))
+      const { own, near } = find(rows, gpu.value, cpu.value)
+      if (own.length) {
+        const [best, ...others] = own
+        box.replaceChildren(
+          el('div', { className: 'figure' }, whole(best.fps), el('small', {}, ' fps')),
+          el('p', { className: 'low' }, `1% low: ${whole(best.low1)} fps`),
+          el('p', {}, `${picture(best)} · no Frame Generation · ${best.ram.join(' or ')} GB RAM · Phantom v${best.version} · ${measures(best.count)}`),
+          ...(others.length ? [el('ul', { className: 'more' }, ...others.slice(0, 6).map((r) => el('li', {}, el('span', {}, `v${r.version} · ${picture(r)}`), el('b', {}, `${whole(r.fps)} fps`))))] : []))
+      } else if (near.length) {
+        box.replaceChildren(
+          el('h3', {}, 'No result for these two together yet'),
+          el('p', {}, `This is what the ${gpu.value} did beside other processors:`),
+          el('ul', { className: 'more' }, ...near.slice(0, 6).map((r) => el('li', {}, el('span', {}, `${r.cpu} · ${picture(r)}`), el('b', {}, `${whole(r.fps)} fps`)))),
+          sendButton('Be the first to measure it'))
+      } else {
+        box.replaceChildren(
+          el('h3', {}, 'Nobody has measured this PC yet'),
+          el('p', {}, `There is no result with the ${gpu.value}. We do not guess, so there is no number here.`),
+          sendButton('Be the first to measure it'))
+      }
+    }
+
+    function table() {
+      const list = grouped(rows)
+      if (!list.length) return at('all').replaceChildren(el('p', { className: 'lead' }, 'No results yet. Yours can be the first.'))
+      const head = [['Graphics card'], ['Processor'], ['Picture'], ['Phantom'], ['FPS', 'n'], ['1% low', 'n'], ['Results', 'n']]
+      const body = list.map((r) => el('tr', {}, ...[[r.gpu], [r.cpu], [picture(r)], [`v${r.version}`], [whole(r.fps), 'n'], [whole(r.low1), 'n'], [String(r.count), 'n']]
+        .map(([text, className = '']) => el('td', { className }, text))))
+      at('all').replaceChildren(el('div', { className: 'scroll' }, el('table', {}, el('thead', {}, el('tr', {}, ...head.map(([text, className = '']) => el('th', { className, scope: 'col' }, text)))), el('tbody', {}, ...body))))
+    }
+
+    function form() {
+      const text = at('text').value.trim(), seen = text ? readBenchmark(text) : null
+      at('read').textContent = !text ? '' : seen ? `Read: ${seen.fps} fps, 1% low ${seen.low1} fps.` : 'This is not a whole benchmark.txt. Was the benchmark stopped early?'
+      // (An address may not be too long; the form has room to paste it again.)
+      at('form').href = formAddress({ gpu: gpu.value, cpu: cpu.value, result: text.length < 4000 ? text : '' })
+    }
+
+    /** What is picked stays in the address, so it can be shared. */
+    function picked() {
+      history.replaceState(null, '', gpu.value || cpu.value ? `#${new URLSearchParams({ gpu: gpu.value, cpu: cpu.value })}` : location.pathname)
+      answer(); form()
+    }
+
+    try {
+      const got = await fetch('results.json', { cache: 'no-cache' })
+      if (!got.ok) throw new Error(String(got.status))
+      rows = usable((await got.json()).results)
+      fill(gpu, names(rows, 'gpu', CARDS), 'Choose your card')
+      fill(cpu, names(rows, 'cpu', PROCESSORS), 'Choose your processor')
+      const asked = new URLSearchParams(location.hash.slice(1))
+      for (const [select, key] of [[gpu, 'gpu'], [cpu, 'cpu']]) if ([...select.options].some((o) => o.value === asked.get(key))) select.value = asked.get(key)
+      answer(); table()
+    } catch {
+      at('answer').replaceChildren(el('h3', {}, 'The results could not be loaded'), el('p', {}, 'Reload the page to try again.'))
+    }
+    form()
+    gpu.addEventListener('change', picked)
+    cpu.addEventListener('change', picked)
+    at('text').addEventListener('input', form)
+  </script>
+</body>
+</html>
