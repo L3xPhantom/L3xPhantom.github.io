@@ -56,3 +56,19 @@ export function names(rows, key, known) {
   const measured = [...new Set(rows.map((r) => r[key]))].sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
   return { measured, others: known.filter((name) => !measured.includes(name)) }
 }
+
+/** Reads `benchmark.txt` of Phantom's benchmark (native/crates/tequila-pc/src/scene/bench.rs): the first values it measures are the same on every PC. */
+export function readBenchmark(text) {
+  const line = /^# the best picture: ([\d.]+) fps, 99 of 100 frames within ([\d.]+) ms/m.exec(text)
+  const lows = /^# lows, the best picture: 1% ([\d.]+) fps \([\d.]+ ms\), 0\.1% ([\d.]+) fps/m.exec(text)
+  if (!line || !lows) return null
+  const [fps, low1, low01] = [line[1], lows[1], lows[2]].map(Number)
+  return number(fps, 1000) && number(low1, 1000) && low1 <= fps ? { fps, low1, low01 } : null
+}
+
+/** The address of the form on GitHub with what is known already filled in. */
+export function formAddress({ gpu = '', cpu = '', result = '' }) {
+  const fields = new URLSearchParams({ template: 'pc_result.yml', title: `[Result] ${[gpu, cpu].filter(Boolean).join(' + ') || 'My PC'}` })
+  for (const [key, value] of Object.entries({ gpu, cpu, result })) if (value) fields.set(key, value)
+  return `https://github.com/L3xPhantom/phantom-source/issues/new?${fields}`
+}
