@@ -43,8 +43,7 @@
     .finder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); gap: 24px 48px; margin-top: 32px; }
     label { display: grid; gap: 6px; font-size: 14px; color: var(--fg-muted); }
     label + label { margin-top: 16px; }
-    select, textarea { width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--raised); color: var(--fg); font: inherit; font-size: 15px; }
-    textarea { min-height: 120px; resize: vertical; font: 13px/1.5 Consolas, monospace; }
+    select { width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--raised); color: var(--fg); font: inherit; font-size: 15px; }
     .answer { min-height: 250px; padding: 28px; border-radius: 10px; background: var(--surface); }
     .figure { font-size: 84px; color: var(--accent); font-variant-numeric: tabular-nums; }
     .figure small { font-size: 0.4em; color: var(--fg-muted); }
@@ -54,9 +53,6 @@
     .more li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; }
     .more b { font-variant-numeric: tabular-nums; }
 
-    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 18px; padding: 8px 20px; border: 0; border-radius: 6px; background: var(--hover); color: var(--fg); font: inherit; font-size: 15px; font-weight: 650; text-decoration: none; cursor: pointer; }
-    .btn:hover { background: var(--line-strong); }
-
     .scroll { margin-top: 24px; overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
     th, td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
@@ -64,17 +60,10 @@
     td.n, th.n { text-align: right; }
     td.n:not(:last-child) { font-weight: 700; }
 
-    .two { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px 56px; }
-    ol.steps { display: grid; gap: 18px; margin-top: 26px; list-style: none; counter-reset: step; }
-    ol.steps li { display: grid; grid-template-columns: 44px minmax(0, 1fr); counter-increment: step; }
-    ol.steps li::before { content: counter(step); font-size: 34px; line-height: 1; font-stretch: 75%; font-weight: 800; color: var(--accent); }
-    .panel { align-self: start; padding: 26px; border-radius: 10px; background: var(--surface); }
-    .panel p { margin: 10px 0 16px; color: var(--fg-muted); font-size: 15px; }
-    .panel output { display: block; margin-top: 12px; font-size: 15px; }
     footer { margin-top: 80px !important; padding-top: 28px; padding-bottom: 56px; font-size: 13.5px; color: var(--fg-dim); }
 
-    @media (max-width: 860px) { .finder, .two { grid-template-columns: minmax(0, 1fr); } }
-    @media (max-width: 480px) { .wrap { padding-left: 18px; padding-right: 18px; } .answer, .panel { padding: 20px; } .figure { font-size: 68px; } }
+    @media (max-width: 860px) { .finder { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 480px) { .wrap { padding-left: 18px; padding-right: 18px; } .answer { padding: 20px; } .figure { font-size: 68px; } }
   </style>
 </head>
 <body>
@@ -83,7 +72,6 @@
     <div class="wrap">
       <a class="logo" href="../" aria-label="Phantom"><img src="../assets/ghost.webp" width="600" height="600" alt="" /><img src="../assets/phantom-name.webp" width="686" height="132" alt="" /></a>
       <nav aria-label="Pages">
-        <a href="../#download">Download</a>
         <a href="../#launcher">Launcher</a>
         <a href="../#mods">Mods</a>
         <a href="./" aria-current="page">Find my PC</a>
@@ -109,37 +97,17 @@
       <div id="all"></div>
     </section>
 
-    <section class="two" id="send">
-      <div>
-        <h2>Measure your PC</h2>
-        <p class="lead">You need Phantom v1.2.9 or newer with the Native renderer. The benchmark of older versions is not the same.</p>
-        <ol class="steps">
-          <li><span>In the game press <strong>F1</strong> and open <strong>Quick tools</strong>, then <strong>Settings advisor</strong>.</span></li>
-          <li><span>Choose <strong>Maximum FPS, Run benchmark</strong>. The plan shows about how long it takes. Start it and leave the PC alone.</span></li>
-          <li><span>The game restarts with a copy of your save. A camera flies the same way through the city once for every setting, at noon, without Frame Generation. Then it brings you back to your own game.</span></li>
-          <li><span>Press <strong>Win + R</strong>, enter <code>%LOCALAPPDATA%\VIper\data\benchmark\7952987A</code> and open <code>benchmark.txt</code>.</span></li>
-        </ol>
-      </div>
-      <div class="panel">
-        <h3>Send your result</h3>
-        <p>Paste the whole text of <code>benchmark.txt</code>. This page reads it on your PC and sends nothing. The button opens a form on GitHub, where you look at it once more. What you post there is public.</p>
-        <label for="text">benchmark.txt <textarea id="text" spellcheck="false" autocomplete="off"></textarea></label>
-        <output id="read" for="text"></output>
-        <a class="btn" id="form" target="_blank" rel="noopener noreferrer">Open the form on GitHub</a>
-      </div>
-    </section>
-
     <section>
       <h2>What the numbers mean</h2>
       <p class="lead">FPS is the average of all frames of the flight. 1% low is what the slowest hundredth of the frames came to, so it shows how smooth it feels. Every PC flies the same way with the best picture of the benchmark: DLSS Quality, full textures, and all people and cars.</p>
-      <p class="lead">Results differ a little from run to run. Only those with the same resolution and console profile can be compared. We look at each result before it goes on the page.</p>
+      <p class="lead">Results differ a little from run to run. Only those with the same resolution and console profile can be compared.</p>
     </section>
 
     <footer>Phantom · Maintained by Lexer (L3xPhantom) · GPL-3.0-or-later · The idea of finding your PC among measured ones comes from <a href="https://leonidatestlab.online/" target="_blank" rel="noopener noreferrer">Leonida Test Lab</a>.</footer>
   </main>
 
   <script type="module">
-    import { CARDS, PROCESSORS, usable, picture, grouped, find, names, readBenchmark, formAddress } from './finder.js'
+    import { CARDS, PROCESSORS, usable, picture, grouped, find, names } from './finder.js'
 
     const at = (id) => document.getElementById(id)
     const el = (tag, props = {}, ...inside) => { const e = Object.assign(document.createElement(tag), props); e.append(...inside); return e }
@@ -152,8 +120,6 @@
       const group = (label, list) => (list.length ? [el('optgroup', { label }, ...list.map((name) => el('option', { value: name }, name)))] : [])
       select.replaceChildren(el('option', { value: '' }, first), ...group('With results', measured), ...group(measured.length ? 'No result yet' : 'All', others))
     }
-
-    function sendButton(text) { return el('a', { className: 'btn', href: '#send' }, text) }
 
     function answer() {
       const box = at('answer')
@@ -170,36 +136,27 @@
         box.replaceChildren(
           el('h3', {}, 'No result for these two together yet'),
           el('p', {}, `This is what the ${gpu.value} did beside other processors:`),
-          el('ul', { className: 'more' }, ...near.slice(0, 6).map((r) => el('li', {}, el('span', {}, `${r.cpu} · ${picture(r)}`), el('b', {}, `${whole(r.fps)} fps`)))),
-          sendButton('Be the first to measure it'))
+          el('ul', { className: 'more' }, ...near.slice(0, 6).map((r) => el('li', {}, el('span', {}, `${r.cpu} · ${picture(r)}`), el('b', {}, `${whole(r.fps)} fps`)))))
       } else {
         box.replaceChildren(
           el('h3', {}, 'Nobody has measured this PC yet'),
-          el('p', {}, `There is no result with the ${gpu.value}. We do not guess, so there is no number here.`),
-          sendButton('Be the first to measure it'))
+          el('p', {}, `There is no result with the ${gpu.value}. We do not guess, so there is no number here.`))
       }
     }
 
     function table() {
       const list = grouped(rows)
-      if (!list.length) return at('all').replaceChildren(el('p', { className: 'lead' }, 'No results yet. Yours can be the first.'))
+      if (!list.length) return at('all').replaceChildren(el('p', { className: 'lead' }, 'No results yet.'))
       const head = [['Graphics card'], ['Processor'], ['Picture'], ['Phantom'], ['FPS', 'n'], ['1% low', 'n'], ['Results', 'n']]
       const body = list.map((r) => el('tr', {}, ...[[r.gpu], [r.cpu], [picture(r)], [`v${r.version}`], [whole(r.fps), 'n'], [whole(r.low1), 'n'], [String(r.count), 'n']]
         .map(([text, className = '']) => el('td', { className }, text))))
       at('all').replaceChildren(el('div', { className: 'scroll' }, el('table', {}, el('thead', {}, el('tr', {}, ...head.map(([text, className = '']) => el('th', { className, scope: 'col' }, text)))), el('tbody', {}, ...body))))
     }
 
-    function form() {
-      const text = at('text').value.trim(), seen = text ? readBenchmark(text) : null
-      at('read').textContent = !text ? '' : seen ? `Read: ${seen.fps} fps, 1% low ${seen.low1} fps.` : 'This is not a whole benchmark.txt. Was the benchmark stopped early?'
-      // (An address may not be too long; the form has room to paste it again.)
-      at('form').href = formAddress({ gpu: gpu.value, cpu: cpu.value, result: text.length < 4000 ? text : '' })
-    }
-
     /** What is picked stays in the address, so it can be shared. */
     function picked() {
       history.replaceState(null, '', gpu.value || cpu.value ? `#${new URLSearchParams({ gpu: gpu.value, cpu: cpu.value })}` : location.pathname)
-      answer(); form()
+      answer()
     }
 
     try {
@@ -214,10 +171,8 @@
     } catch {
       at('answer').replaceChildren(el('h3', {}, 'The results could not be loaded'), el('p', {}, 'Reload the page to try again.'))
     }
-    form()
     gpu.addEventListener('change', picked)
     cpu.addEventListener('change', picked)
-    at('text').addEventListener('input', form)
   </script>
 </body>
 </html>

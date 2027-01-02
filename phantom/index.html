@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b0d1c" />
   <title>Phantom</title>
-  <meta name="description" content="A free, open-source Windows runtime and launcher. You bring your own copy of the game." />
+  <meta name="description" content="A Windows runtime and launcher. You bring your own copy of the game." />
   <link rel="icon" type="image/png" href="assets/phantom-avatar.png" />
   <style>
     /* Phantom's page: the launcher's colours and letters (launcher/src/theme.css, shell.css). */
@@ -47,9 +47,6 @@
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
     .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 18px; border-radius: 6px; background: var(--hover); color: var(--fg); font-size: 14.5px; font-weight: 650; text-decoration: none; }
     .btn:hover { background: var(--line-strong); }
-    .btn.play { min-height: 58px; padding: 10px 30px; border: 2px solid #ffd98a; background: linear-gradient(180deg, #e8303f, #9c0d22); color: #fff4dc; font-size: 21px; font-stretch: 75%; font-weight: 800; }
-    .btn.play:hover { background: linear-gradient(180deg, #ff4a55, #b61229); }
-    .btn.large { min-height: 58px; padding: 10px 24px; font-size: 16px; }
 
     section.block { padding-top: 72px; }
     .lead { max-width: 68ch; margin-top: 12px; color: var(--fg-muted); }
@@ -61,9 +58,6 @@
     .facts p { margin-top: 6px; color: var(--fg-muted); font-size: 15px; }
 
     .two { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 56px; }
-    ol.steps { display: grid; gap: 20px; margin-top: 28px; list-style: none; counter-reset: step; }
-    ol.steps li { display: grid; grid-template-columns: 44px minmax(0, 1fr); counter-increment: step; }
-    ol.steps li::before { content: counter(step); font-size: 34px; line-height: 1; font-stretch: 75%; font-weight: 800; color: var(--accent); }
     .panel { align-self: start; padding: 26px; border-radius: 10px; background: var(--surface); }
     .panel h3 { font-size: 26px; }
     .panel p { margin-top: 10px; color: var(--fg-muted); font-size: 15px; }
@@ -110,14 +104,12 @@
         (() => { const now = new Date(); if (now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 7)) document.querySelector('.logo img').src = 'assets/ghost-holiday.webp'; })();
       </script>
       <nav aria-label="Page sections">
-        <a href="#download">Download</a>
         <a href="#launcher">Launcher</a>
         <a href="#mods">Mods</a>
         <a href="pc/">Find my PC</a>
       </nav>
       <nav aria-label="Elsewhere">
         <a href="https://fluxer.gg/QEjDUBkd" target="_blank" rel="noopener noreferrer">Fluxer</a>
-        <a href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
     </div>
   </header>
@@ -126,11 +118,8 @@
     <section class="hero">
       <div class="wrap">
         <h1>Your copy, on your PC.</h1>
-        <p>Phantom is a free, open-source Windows runtime and launcher. You bring your own copy of the game.</p>
-        <div class="actions">
-          <a class="btn play" href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">Download Phantom v1.2.9</a>
-          <a class="btn large" href="https://github.com/L3xPhantom/phantom-source" target="_blank" rel="noopener noreferrer">Source code</a>
-        </div>
+        <p>Phantom is a Windows runtime and launcher. You bring your own copy of the game.</p>
+        <p><strong>Phantom is no longer public, so there is no download here.</strong></p>
       </div>
     </section>
 
@@ -148,18 +137,13 @@
     <a id="testers" aria-hidden="true"></a>
     <section class="block wrap two" id="download">
       <div>
-        <h2>Download and install</h2>
-        <p class="lead">For Windows 10 and 11 with an NVIDIA RTX card. AMD and Intel cards were not tested and can crash.</p>
-        <ol class="steps">
-          <li><span>Download <code>phantom-win64.zip</code> from <a href="https://github.com/L3xPhantom/phantom-source/releases/latest" target="_blank" rel="noopener noreferrer">the newest release</a>.</span></li>
-          <li><span>Extract it to a folder of its own, not into the game folder.</span></li>
-          <li><span>Run <code>phantom-launcher.exe</code>, select your game folder, and install what the Runtimes tab asks for. The launcher finds later updates itself.</span></li>
-          <li><span>Press <strong>Play</strong>. The first time, all shaders are prepared before the game. This can take an hour or more, then the game starts by itself.</span></li>
-        </ol>
+        <h2>Already have Phantom?</h2>
+        <p class="lead">It goes on working as before. The launcher no longer finds updates, because new versions are not public.</p>
+        <p class="lead">Phantom is for Windows 10 and 11 with an NVIDIA RTX card. AMD and Intel cards were not tested and can crash.</p>
       </div>
       <div class="panel" id="estimator">
         <h3>How fast will it run?</h3>
-        <p>Pick your graphics card and processor, and see what Phantom's own benchmark measured on PCs like yours. You can send the result of your PC too.</p>
+        <p>Pick your graphics card and processor, and see what Phantom's own benchmark measured on PCs like yours.</p>
         <a class="btn" href="pc/">Find my PC</a>
       </div>
     </section>
@@ -513,15 +497,14 @@
     <section class="block wrap two">
       <div id="fluxer">
         <h2>Questions and bugs</h2>
-        <p class="lead">News and help are in the Phantom community on Fluxer. For a bug, use <em>Report a problem</em> in the launcher and attach the zip to an issue on GitHub.</p>
+        <p class="lead">News and help are in the Phantom community on Fluxer. For a bug, use <em>Report a problem</em> in the launcher and tell us about it there.</p>
         <div class="actions">
           <a class="btn" href="https://fluxer.gg/QEjDUBkd" target="_blank" rel="noopener noreferrer">Join on Fluxer</a>
-          <a class="btn" href="https://github.com/L3xPhantom/phantom-source/issues/new" target="_blank" rel="noopener noreferrer">Report a bug on GitHub</a>
         </div>
       </div>
       <div class="panel" id="support">
         <h3>Support Phantom</h3>
-        <p>Phantom is free. A coffee helps Lexer, who maintains it, to keep working on it and testing it.</p>
+        <p>A coffee helps Lexer, who maintains Phantom, to keep working on it and testing it.</p>
         <div class="actions"><a class="btn" href="https://buymeacoffee.com/lexiphantom67" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a></div>
       </div>
     </section>
